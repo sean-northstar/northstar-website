@@ -139,21 +139,45 @@
   line-height: 1.1;
 }
 
+.shop-stock {
+  display: inline-block;
+  margin: 0 0 1rem;
+  padding: 0.35rem 0.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 999px;
+  font-family: 'Poppins', Arial, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.92);
+  background: rgba(0, 0, 0, 0.18);
+}
+
 .shop-product-copy {
-  margin: 0 0 1.75rem;
+  margin: 0 0 1rem;
   font-family: 'Poppins', Arial, sans-serif;
   font-size: 0.98rem;
   line-height: 1.75;
   color: rgba(255, 255, 255, 0.84);
 }
 
-.stripe-product {
-  min-height: 0;
+.shop-support-note {
+  margin: 0;
+  font-family: 'Poppins', Arial, sans-serif;
+  font-size: 0.98rem;
+  line-height: 1.75;
+  color: rgba(255, 255, 255, 0.84);
 }
 
-.stripe-product stripe-buy-button {
-  display: block;
-  width: 100%;
+.shop-support-note a {
+  color: white;
+  font-weight: 600;
+  text-underline-offset: 0.18em;
+}
+
+.shop-support-note a:hover {
+  color: rgba(255, 255, 255, 0.78);
 }
 
 @media (max-width: 900px) {
@@ -216,7 +240,8 @@
     margin-bottom: 0.75rem;
   }
 
-  .shop-product-copy {
+  .shop-product-copy,
+  .shop-support-note {
     max-width: 410px;
     margin-right: auto;
     margin-left: auto;

@@ -1,21 +1,8 @@
-import React, { useEffect } from 'react';
+import React from 'react';
+import { Link } from 'react-router-dom';
 import './Shop.css';
 
-const BUY_BUTTON_ID = 'buy_btn_1UFXmVEnwS9j9OFlY9Tfvuey';
-const STRIPE_PUBLISHABLE_KEY = 'pk_live_51SEXjZEnwS9j9OFlmyMdQKxz7rIHb47MxLJM18X1HnCZ8aOTeffdWGtwftm9rTE2za1uEELkbA5SVlC0zKosk5jn00xVRmDoos';
-
 const Shop: React.FC = () => {
-  useEffect(() => {
-    if (document.querySelector('script[src="https://js.stripe.com/v3/buy-button.js"]')) {
-      return;
-    }
-
-    const script = document.createElement('script');
-    script.src = 'https://js.stripe.com/v3/buy-button.js';
-    script.async = true;
-    document.body.appendChild(script);
-  }, []);
-
   return (
     <div className="shop-page">
       <main className="shop-main">
@@ -44,17 +31,14 @@ const Shop: React.FC = () => {
 
             <div className="shop-product-details">
               <h2>Northstar Mug</h2>
+              <p className="shop-stock">Out of stock</p>
               <p className="shop-product-copy">
-                support the mission by buying our signature mug!
+                More is coming soon.
               </p>
-
-              <div className="stripe-product">
-                <stripe-buy-button
-                  buy-button-id={BUY_BUTTON_ID}
-                  publishable-key={STRIPE_PUBLISHABLE_KEY}
-                >
-                </stripe-buy-button>
-              </div>
+              <p className="shop-support-note">
+                If you want to be ahead of the latest drops,{' '}
+                <Link to="/support">support us monthly</Link>.
+              </p>
             </div>
           </div>
         </section>
