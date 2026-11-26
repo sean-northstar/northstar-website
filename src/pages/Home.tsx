@@ -199,6 +199,9 @@ const Home: React.FC = () => {
                     src={slide.src}
                     alt={slide.alt}
                     className={`hero-slideshow-image ${slide.src.includes('sean union') ? 'sean-union-position' : ''} ${index === currentSlide ? 'active' : ''}`}
+                    fetchPriority={index === 0 ? 'high' : 'low'}
+                    loading={index === 0 ? 'eager' : 'lazy'}
+                    aria-hidden={index === currentSlide ? undefined : true}
                   />
                 ))}
 
