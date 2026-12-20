@@ -1,0 +1,89 @@
+/* Livestream Page Styles */
+.livestream-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  color: white;
+  position: relative;
+}
+
+.livestream-main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  padding: 2rem 1rem;
+  margin-top: 80px;
+  position: relative;
+  z-index: 2;
+}
+
+.livestream-content {
+  max-width: 720px;
+  width: 100%;
+  text-align: center;
+}
+
+.livestream-title {
+  font-size: 3rem;
+  font-weight: 400;
+  line-height: 1.2;
+  margin-bottom: 0.75rem;
+  font-family: 'Lora', serif;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.livestream-when {
+  font-size: 1.2rem;
+  opacity: 0.95;
+  margin-bottom: 2rem;
+}
+
+.livestream-poster {
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+  border-radius: 15px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  margin-bottom: 2rem;
+}
+
+.livestream-text {
+  text-align: left;
+  font-size: 1.15rem;
+  line-height: 1.8;
+  margin-bottom: 2rem;
+}
+
+.livestream-text p {
+  margin-bottom: 1rem;
+}
+
+.livestream-button {
+  display: inline-block;
+  background: white;
+  color: #B71C1C;
+  font-family: 'Lora', serif;
+  font-size: 1.2rem;
+  font-weight: 600;
+  padding: 0.9rem 2.2rem;
+  border-radius: 999px;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  margin-bottom: 2rem;
+}
+
+.livestream-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}
+
+@media (max-width: 600px) {
+  .livestream-title {
+    font-size: 2.2rem;
+  }
+
+  .livestream-text {
+    font-size: 1.05rem;
+  }
+}

@@ -8,6 +8,7 @@ import Home from './pages/Home';
 import About from './pages/About';
 import Support from './pages/Support';
 import Shop from './pages/Shop';
+import Livestream from './pages/Livestream';
 
 const App: React.FC = () => {
   return (
@@ -21,6 +22,7 @@ const App: React.FC = () => {
           <Route path="/about" element={<About />} />
           <Route path="/support" element={<Support />} />
           <Route path="/shop" element={<Shop />} />
+          <Route path="/livestream" element={<Livestream />} />
         </Routes>
         
         <Footer />

@@ -42,6 +42,9 @@ const Navbar: React.FC = () => {
           <Link to="/shop" className="navbar-link">
             Shop
           </Link>
+          <Link to="/livestream" className="navbar-link">
+            Livestream
+          </Link>
         </div>
 
         {/* Mobile Dropdown Button */}
@@ -64,6 +67,9 @@ const Navbar: React.FC = () => {
             </Link>
             <Link to="/shop" className="dropdown-link" onClick={() => setIsDropdownOpen(false)}>
               Shop
+            </Link>
+            <Link to="/livestream" className="dropdown-link" onClick={() => setIsDropdownOpen(false)}>
+              Livestream
             </Link>
           </div>
         </div>
